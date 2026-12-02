@@ -1,4 +1,4 @@
-import VideoPlaylist, { type PlaylistVideo } from "@/components/VideoPlaylist";
+import VideoPlaylist, { type PlaylistVideo } from "@/features/home/components/VideoPlaylist";
 
 export default function VideoSection({
   title = "Our Video",

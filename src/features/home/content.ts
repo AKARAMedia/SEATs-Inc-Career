@@ -1,4 +1,4 @@
-import type { SocialPost } from "@/components/SocialFeed";
+import type { SocialPost } from "@/features/home/components/SocialFeed";
 
 export const HERO = {
   photo: "/media/2026/10/team-photo-hero.jpg",

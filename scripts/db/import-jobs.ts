@@ -4,11 +4,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import * as cheerio from "cheerio";
-import { jobs } from "../src/db/schema";
-import { sanitizeBody } from "../src/lib/sanitize";
+import { jobs } from "../../src/db/schema";
+import { sanitizeBody } from "../../src/lib/sanitize";
 import { scriptDb } from "./script-db";
 
-const root = path.resolve(import.meta.dirname, "..", "content-export");
+const root = path.resolve(import.meta.dirname, "..", "..", "data", "wp-export");
 const wpJobs: { id: number; slug: string; title: string; date: string }[] = JSON.parse(
   fs.readFileSync(path.join(root, "jobs.json"), "utf8"),
 );

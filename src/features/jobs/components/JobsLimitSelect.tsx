@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { jobsHref, type JobsQuery } from "@/lib/jobs-url";
+import { jobsHref, type JobsQuery } from "@/features/jobs/lib/jobs-url";
 
 const OPTIONS = [6, 12, 24, 50];
 

@@ -1,6 +1,6 @@
 "use server";
 
-import { loadJobs, type PublicJob } from "@/lib/jobs";
+import { loadJobs, type PublicJob } from "@/features/jobs/lib/jobs";
 
 // The home page shows a 2 x 2 grid.
 const PREVIEW_COUNT = 4;

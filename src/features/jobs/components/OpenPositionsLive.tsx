@@ -2,10 +2,10 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import JobCard from "@/components/JobCard";
+import JobCard from "@/features/jobs/components/JobCard";
 import { useVisibleInterval } from "@/hooks/useVisibleInterval";
-import { getOpenPositionsPreview } from "@/app/(site)/open-positions.actions";
-import type { PublicJob } from "@/lib/jobs";
+import { getOpenPositionsPreview } from "@/features/jobs/actions";
+import type { PublicJob } from "@/features/jobs/lib/jobs";
 
 type State = { status: "loading" } | { status: "error" } | { status: "ready"; jobs: PublicJob[] };
 

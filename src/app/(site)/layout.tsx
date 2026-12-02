@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Open_Sans, Montserrat, Kantumruy_Pro } from "next/font/google";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import FloatingApplyButton from "@/components/FloatingApplyButton";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import FloatingApplyButton from "@/components/layout/FloatingApplyButton";
 import "../globals.css";
 
 const openSans = Open_Sans({ subsets: ["latin"], variable: "--font-open-sans", display: "swap" });
