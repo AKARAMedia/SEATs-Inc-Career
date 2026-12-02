@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { GalleryPhoto } from "@/content/home";
+import type { GalleryPhoto } from "@/features/home/content";
 
 export default function PhotoGallery({ photos }: { photos: GalleryPhoto[] }) {
   return (

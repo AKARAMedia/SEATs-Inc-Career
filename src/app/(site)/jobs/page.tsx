@@ -1,14 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import AutoRefresh from "@/components/AutoRefresh";
-import JobCard from "@/components/JobCard";
-import JobsUnavailable from "@/components/JobsUnavailable";
-import JobsFilters from "@/components/JobsFilters";
-import JobsLimitSelect from "@/components/JobsLimitSelect";
-import { DEPARTMENTS, departmentLogo } from "@/lib/departments";
-import { loadJobs } from "@/lib/jobs";
-import { jobsHref, type JobsQuery } from "@/lib/jobs-url";
+import AutoRefresh from "@/features/jobs/components/AutoRefresh";
+import JobCard from "@/features/jobs/components/JobCard";
+import JobsUnavailable from "@/features/jobs/components/JobsUnavailable";
+import JobsFilters from "@/features/jobs/components/JobsFilters";
+import JobsLimitSelect from "@/features/jobs/components/JobsLimitSelect";
+import { DEPARTMENTS, departmentLogo } from "@/features/jobs/lib/departments";
+import { loadJobs } from "@/features/jobs/lib/jobs";
+import { jobsHref, type JobsQuery } from "@/features/jobs/lib/jobs-url";
 import { TELEGRAM_HR } from "@/lib/links";
 
 const DEFAULT_LIMIT = 6;

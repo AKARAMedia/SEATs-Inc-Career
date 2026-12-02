@@ -1,7 +1,7 @@
 """Discovery export: pull all content/assets from the live WordPress site.
 
 Usage: python -I scripts/export-live-site.py
-Writes to content-export/ (raw HTML, JSON) and public/media/ (images).
+Writes to data/wp-export/ (raw HTML, JSON) and public/media/ (images).
 
 Adapted from the seats-inc.com rebuild's export script. This site
 (seatsinc-career.com) is single-language (no TranslatePress JA split) and
@@ -16,8 +16,8 @@ import urllib.parse
 import urllib.request
 
 BASE = "https://seatsinc-career.com"
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-OUT = os.path.join(ROOT, "content-export")
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+OUT = os.path.join(ROOT, "data", "wp-export")
 MEDIA = os.path.join(ROOT, "public", "media")
 UA = {"User-Agent": "Mozilla/5.0 (seatsinc-career rebuild export)"}
 

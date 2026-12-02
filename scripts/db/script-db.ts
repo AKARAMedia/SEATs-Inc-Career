@@ -1,6 +1,6 @@
 // DB client for CLI scripts (mirrors src/db/index.ts without the server-only guard).
 import path from "node:path";
-import * as schema from "../src/db/schema";
+import * as schema from "../../src/db/schema";
 
 export async function scriptDb() {
   if (process.env.DATABASE_URL) {

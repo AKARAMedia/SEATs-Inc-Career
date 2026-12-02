@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { jobsHref } from "@/lib/jobs-url";
+import { jobsHref } from "@/features/jobs/lib/jobs-url";
 
 type Option = { value: string; label: string };
 

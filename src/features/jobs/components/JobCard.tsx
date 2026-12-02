@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import JobIcon from "@/components/JobIcon";
-import { departmentLogo } from "@/lib/departments";
-import { daysSince, postedLabel } from "@/lib/job-format";
-import type { PublicJob } from "@/lib/jobs";
+import JobIcon from "@/features/jobs/components/JobIcon";
+import { departmentLogo } from "@/features/jobs/lib/departments";
+import { daysSince, postedLabel } from "@/features/jobs/lib/job-format";
+import type { PublicJob } from "@/features/jobs/lib/jobs";
 
 const AVATAR_STYLES = [
   "bg-primary/15 text-primary",

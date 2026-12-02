@@ -1,13 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import { TELEGRAM_RECRUIT } from "@/lib/links";
-import CtaApplyBand from "@/components/CtaApplyBand";
-import SocialFeed from "@/components/SocialFeed";
-import PhotoGallery from "@/components/PhotoGallery";
-import BenefitsGrid from "@/components/BenefitsGrid";
-import HeroTitle from "@/components/HeroTitle";
-import InterviewCarousel from "@/components/InterviewCarousel";
-import OpenPositionsLive from "@/components/OpenPositionsLive";
+import CtaApplyBand from "@/features/home/components/CtaApplyBand";
+import SocialFeed from "@/features/home/components/SocialFeed";
+import PhotoGallery from "@/features/home/components/PhotoGallery";
+import BenefitsGrid from "@/features/home/components/BenefitsGrid";
+import HeroTitle from "@/features/home/components/HeroTitle";
+import InterviewCarousel from "@/features/home/components/InterviewCarousel";
+import OpenPositionsLive from "@/features/jobs/components/OpenPositionsLive";
 import {
   HERO,
   CEO_MESSAGE,
@@ -21,7 +21,7 @@ import {
   BUSINESSES,
   COMPANY_GOAL,
   OUTBOUND_BANNER,
-} from "@/content/home";
+} from "@/features/home/content";
 
 export default function HomePage() {
   return (

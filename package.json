@@ -13,9 +13,9 @@
     "cf:deploy": "opennextjs-cloudflare build && dotenvx run -f .env.deploy -- opennextjs-cloudflare deploy",
     "cf:typegen": "wrangler types",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "tsx scripts/migrate.ts",
-    "db:import-jobs": "tsx scripts/import-jobs.ts",
-    "export:live": "python -I scripts/export-live-site.py"
+    "db:migrate": "tsx scripts/db/migrate.ts",
+    "db:import-jobs": "tsx scripts/db/import-jobs.ts",
+    "export:live": "python -I scripts/export/export-live-site.py"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.5.11",

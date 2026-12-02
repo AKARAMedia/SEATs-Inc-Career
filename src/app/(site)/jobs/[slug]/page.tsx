@@ -1,18 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { departmentLogo } from "@/lib/departments";
-import { postedLabel } from "@/lib/job-format";
-import { splitJobDescription, type SectionKind } from "@/lib/job-sections";
-import { getJob, JobsUnavailableError } from "@/lib/jobs";
+import { departmentLogo } from "@/features/jobs/lib/departments";
+import { postedLabel } from "@/features/jobs/lib/job-format";
+import { splitJobDescription, type SectionKind } from "@/features/jobs/lib/job-sections";
+import { getJob, JobsUnavailableError } from "@/features/jobs/lib/jobs";
 import { getHrContact } from "@/lib/settings";
 import { TELEGRAM_HR } from "@/lib/links";
-import AutoRefresh from "@/components/AutoRefresh";
-import BackToJobs from "@/components/BackToJobs";
-import JobsUnavailable from "@/components/JobsUnavailable";
-import HrContactCard from "@/components/HrContactCard";
-import JobIcon from "@/components/JobIcon";
-import ApplyForm from "@/components/ApplyForm";
+import AutoRefresh from "@/features/jobs/components/AutoRefresh";
+import BackToJobs from "@/features/jobs/components/BackToJobs";
+import JobsUnavailable from "@/features/jobs/components/JobsUnavailable";
+import HrContactCard from "@/features/jobs/components/HrContactCard";
+import JobIcon from "@/features/jobs/components/JobIcon";
+import ApplyForm from "@/features/jobs/components/ApplyForm";
 
 // Job data and department logos come from the live jobs API, so render per request (not at build time)
 export const dynamic = "force-dynamic";
